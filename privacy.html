@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MealLock AI — Privacy Policy</title>
+<meta name="description" content="How MealLock AI handles your data: local journal storage, the optional AI food check, notifications, and Screen Time focus.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>MealLock AI — Privacy Policy</h1>
+  <p class="lede">What the app stores, what leaves your phone, and what you can delete.</p>
+  <p class="updated">Last updated 30 December 2026. This policy describes version 1.0 of MealLock AI.</p>
+</header>
+
+<div class="critical">
+  <p><strong>MealLock is not medical care.</strong> It does not measure what you eat, confirm that you ate, or provide treatment or medical advice. It does not require you to eat or to log anything.</p>
+</div>
+
+<h2>Summary</h2>
+<div class="card">
+<ul>
+  <li>No account, no sign-in, no phone number, no ads, no analytics.</li>
+  <li>Your meals, settings, journal entries and photos stay on your device.</li>
+  <li>One optional feature sends data off your phone: the AI food check. It sends a resized copy of a photo you chose, only after you allow it, and only when you add a new photo log. You can decline or withdraw it at any time.</li>
+  <li>Screen Time choices are opaque Apple tokens handled on your device.</li>
+  <li>You can delete individual entries, or all local journal data, inside the app.</li>
+</ul>
+</div>
+
+<h2>What stays on your device</h2>
+<p>Your meal schedule, reminder times, journal entries, saved photos, app settings and consent choices are stored in the app's local storage on your iPhone. If you back up your device to iCloud or a computer, that backup may include this data, under your own backup settings. MealLock has no way to read it.</p>
+<p>Deleting an entry removes its photo from the app's storage. <em>Clear all local journal data</em> in Settings removes the journal and its local photos. Deleting local data cannot undo processing that already happened on a server (see below).</p>
+
+<h2>The AI food check</h2>
+<p>Adding a <em>new</em> photo log is optional. When you do, and only after you grant explicit permission inside the app, MealLock resizes the photo on your device and sends it over HTTPS to its own backend, which forwards it to OpenAI to determine whether visible food is in the picture. The result comes back as one of three answers: food, no food, or uncertain.</p>
+<p>A photo never proves eating, and the result is not medical information. The app does not save a log when the answer is "no food" or "uncertain", and it does not measure calories or nutrition in this version.</p>
+<ul>
+  <li><strong>What is sent:</strong> the resized image, and the request data needed to complete it.</li>
+  <li><strong>Who receives it:</strong> the MealLock backend, hosted by Render, and OpenAI.</li>
+  <li><strong>Retention:</strong> the backend is designed to process images in memory without storing them permanently. OpenAI and the hosting provider process request data under their own retention and security policies. This is not a promise of zero retention by those providers.</li>
+  <li><strong>Also processed:</strong> request metadata such as your IP address, for rate limiting and hosting security.</li>
+  <li><strong>Your control:</strong> withhold or withdraw photo permission and no new photo log or upload happens. Everything else in the app keeps working.</li>
+</ul>
+<p>Photos you saved in an earlier version stay on your device until you delete them. Nothing already uploaded can be recalled.</p>
+
+<h2>Notifications</h2>
+<p>Reminders are scheduled by iOS on your device at the times you set. They contain no personal information, and nothing about them is sent to MealLock or anyone else.</p>
+
+<h2>Screen Time and focus</h2>
+<p>These features are optional.</p>
+<p>When you choose apps or categories to shield, iOS gives the app opaque tokens instead of names. MealLock cannot read which apps you picked. Those tokens, your always-allowed exceptions, and your focus settings are stored on your device.</p>
+<p>To apply app shields while MealLock is closed, iOS runs a small companion extension that ships inside the app. It needs to know which meals you have already logged today, so that a shield can be removed the moment a photo is accepted. The app writes only that: the meal identifiers that have an accepted photo, plus the opaque app tokens and the late-meal settings, into a shared storage area that both the app and its extension can read. The extension has no access to your journal, your photos, your nutrition data, your password or the AI service.</p>
+<p>None of it is sent to the backend.</p>
+
+<h3>The late-meal lock</h3>
+<p>If you turn on the late-meal lock, an overdue meal with no accepted photo causes the apps you chose to be shielded, until a photo the check accepts, until you enter your password, or until midnight. At midnight the previous day's statuses are cleared and any lock ends. You can stop any MealLock restriction at any time, without a password, by turning off Screen Time access for MealLock in iPhone Settings.</p>
+<p>The app counts how many times focus was ended with the password in the current week. That count is stored on your device only.</p>
+
+<h3>Password</h3>
+<p>If you set a selection password, it is stored in the iOS Keychain on this device only. It is not written to the journal, the shared extension storage, the backend, or any AI request. It is never sent anywhere, and MealLock cannot recover it for you. If you forget it, a late-meal lock still ends at midnight, and iPhone Settings can remove restrictions immediately.</p>
+
+<h2>What the app does not do</h2>
+<ul>
+  <li>It does not require or offer an account, and it never asks for a phone number or sends a text message.</li>
+  <li>It does not include advertising or third-party analytics.</li>
+  <li>It does not sell or share your data with anyone for marketing.</li>
+  <li>It does not track you across other apps or websites.</li>
+  <li>It does not read your journal, photos or focus choices on any server.</li>
+</ul>
+
+<h2>Permissions and how to change them</h2>
+<ul>
+  <li><strong>Camera and photos:</strong> used only to take or choose a photo you asked to log. Change in iPhone <em>Settings → MealLock</em>, or withdraw permission in the app.</li>
+  <li><strong>Notifications:</strong> used for the reminders you turn on. Change in iPhone Settings.</li>
+  <li><strong>Screen Time:</strong> used for focus and the late-meal lock. Change in iPhone <em>Settings → Screen Time</em>.</li>
+</ul>
+
+<h2>Children</h2>
+<p>MealLock is not intended for children. It is a routine aid for adults, and it is not a treatment for an eating disorder.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app's data handling changes, this page changes with it and the date at the top is updated.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data: <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a>.</p>
+
+<nav>
+  <a href="index.html">Support</a>
+</nav>
+
+<footer>
+  <p>MealLock AI. Store your own copy of this text, and keep it in step with the app.</p>
+</footer>
+</main>
+</body>
+</html>
